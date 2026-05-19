@@ -1,0 +1,18 @@
+body{
+    background: #f8fafc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    padding-top: 40px;
+}
+
+.hero-image{
+    max-width: 400px;
+}
+
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
